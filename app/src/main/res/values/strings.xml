@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Controle de Produtos</string>
+    <string name="budget_label">Valor total disponível</string>
+    <string name="spent_label">Usado</string>
+    <string name="remaining_label">Restante</string>
+    <string name="over_budget_warning">O valor total não pode ultrapassar 150.</string>
+</resources>
