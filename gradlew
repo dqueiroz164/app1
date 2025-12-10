@@ -27,7 +27,7 @@ while [ -h "$PRG" ] ; do
   else
     PRG="$(dirname "$PRG")/$link"
   fi
-fi
+done
 SAVED="$(pwd)"
 cd "$(dirname "$PRG")" >/dev/null
 APP_HOME="$(pwd -P)"
